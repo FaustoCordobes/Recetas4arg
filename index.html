@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recetas de Navidad bien argentinas | Ebook</title>
+<meta name="description" content="Ebook con 33 recetas caseras de Navidad bien argentinas + 4 bonos: vitel toné, pan dulce, matambre, mantecol y más. Paso a paso y fácil.">
+<meta property="og:title" content="Recetas de Navidad bien argentinas">
+<meta property="og:description" content="33 recetas caseras + 4 bonos para la mesa del 24 (y año nuevo), explicadas fácil.">
+<meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_1ykemg2eyk98gr6b7cz07pt9td/d3fb3c03b21cb577a7717cdf1aa714a3_1796692202185.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Yeseva+One&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rojo:#B3122E; --rojo-osc:#7E0B1F; --dorado:#F2B705; --dorado-cl:#FFE7A3;
+    --tinta:#2A0B10; --crema:#FFF8EC; --blanco:#fff; --verde:#25D366;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Figtree,system-ui,sans-serif;color:var(--tinta);background:var(--crema);font-size:18px;line-height:1.6}
+  h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.15}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* Barra de oferta */
+  .promo{background:var(--tinta);color:var(--dorado-cl);text-align:center;font-size:15px;padding:10px 16px;font-weight:600}
+  .promo b{color:var(--dorado)}
+  .promo .cupon{display:inline-block;border:1.5px dashed var(--dorado);border-radius:6px;padding:0 8px;margin:0 4px;color:var(--dorado);letter-spacing:.5px}
+
+  /* Hero */
+  .hero{background:radial-gradient(circle at 15% 20%,#C8173A 0,var(--rojo) 40%,var(--rojo-osc) 100%);color:var(--blanco);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,231,163,.55) 1.2px,transparent 1.6px);background-size:34px 34px;opacity:.35;pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center;padding:70px 22px 80px;position:relative}
+  .etiqueta{display:inline-block;background:var(--dorado);color:var(--tinta);font-weight:800;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:clamp(40px,6vw,68px);margin-bottom:18px}
+  .hero h1 span{color:var(--dorado)}
+  .hero p.bajada{font-size:20px;max-width:520px;opacity:.95;margin-bottom:28px}
+  .precio{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+  .precio .monto{font-family:"Yeseva One",serif;font-size:46px;color:var(--dorado)}
+  .precio .detalle{font-size:15px;opacity:.9}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:Figtree,sans-serif;font-weight:800;font-size:18px;text-decoration:none;border-radius:999px;padding:17px 30px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:none}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-oro{background:var(--dorado);color:var(--tinta);box-shadow:0 8px 0 #B38700}
+  .btn-oro:hover{box-shadow:0 10px 0 #B38700}
+  .btn-oro:active{transform:translateY(4px);box-shadow:0 3px 0 #B38700}
+  .btn svg{width:24px;height:24px;flex:none}
+  .nota-btn{font-size:14px;opacity:.85;margin-top:14px}
+
+  .portada{position:relative;justify-self:center;width:100%;max-width:380px}
+  .portada img{width:100%;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(2.5deg);display:block;background:var(--crema)}
+  .sello{position:absolute;top:-18px;left:-18px;width:104px;height:104px;border-radius:50%;background:var(--dorado);color:var(--tinta);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;text-align:center;line-height:1.05;box-shadow:0 10px 20px rgba(0,0,0,.3);transform:rotate(-12deg)}
+  .sello b{font-family:"Yeseva One",serif;font-size:34px;font-weight:400}
+  .sello small{font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+
+  /* Cuenta regresiva */
+  .cuenta{display:flex;gap:10px;margin-bottom:26px}
+  .cuenta div{background:rgba(42,11,16,.45);border:1px solid rgba(255,231,163,.35);border-radius:10px;padding:8px 12px;min-width:64px;text-align:center}
+  .cuenta b{display:block;font-family:"Yeseva One",serif;font-size:28px;font-weight:400;color:var(--dorado)}
+  .cuenta span{font-size:11px;text-transform:uppercase;letter-spacing:1px;opacity:.85}
+
+  section{padding:80px 0}
+  .titulo{font-size:clamp(32px,4.5vw,46px);text-align:center;margin-bottom:14px}
+  .sub{text-align:center;max-width:640px;margin:0 auto 44px;font-size:19px;opacity:.85}
+
+  /* Recetas */
+  .recetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+  .receta{background:var(--blanco);border-radius:14px;padding:20px 22px;display:flex;align-items:center;gap:14px;font-weight:700;border:1px solid #F1E2C6;box-shadow:0 4px 0 #F1E2C6}
+  .receta .ico{font-size:28px;flex:none}
+  .receta.mas{background:var(--dorado);border-color:var(--dorado);box-shadow:0 4px 0 #B38700}
+
+  /* Beneficios */
+  .beneficios{background:var(--blanco)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--crema);border-radius:18px;padding:30px 26px;border-top:5px solid var(--rojo)}
+  .card .ico{font-size:36px;margin-bottom:10px}
+  .card h3{font-size:26px;margin-bottom:10px;color:var(--rojo)}
+
+  /* Pasos */
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:p}
+  .paso{background:var(--blanco);border-radius:18px;padding:34px 26px 28px;position:relative;border:1px solid #F1E2C6}
+  .paso .num{position:absolute;top:-22px;left:26px;width:46px;height:46px;border-radius:50%;background:var(--rojo);color:var(--blanco);font-family:"Yeseva One",serif;font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px var(--crema)}
+  .paso h3{font-size:24px;margin-bottom:8px}
+  .centro{text-align:center;margin-top:42px}
+  .btn-wa{background:var(--verde);color:#fff;box-shadow:0 8px 0 #1A9E4B}
+  .btn-wa:hover{box-shadow:0 10px 0 #1A9E4B}
+
+  /* FAQ */
+  .faq{background:var(--blanco)}
+  .faq-lista{max-width:760px;margin:0 auto}
+  details{border-bottom:1px solid #EEDCBD;padding:6px 0}
+  summary{list-style:none;cursor:pointer;font-weight:700;font-size:19px;padding:16px 40px 16px 0;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:28px;color:var(--rojo);transition:transform .2s}
+  details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  details p{padding:0 0 18px;opacity:.85}
+
+  /* Cierre */
+  .cierre{background:linear-gradient(160deg,var(--rojo) 0,var(--rojo-osc) 100%);color:var(--blanco);text-align:center}
+  .cierre h2{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+  .cierre h2 span{color:var(--dorado)}
+  .cierre p{font-size:20px;opacity:.92;margin-bottom:30px}
+
+  footer{background:var(--tinta);color:#E8D7B8;text-align:center;padding:26px 20px;font-size:14px}
+  footer a{color:var(--dorado);text-decoration:none;font-weight:700}
+
+  /* Botón flotante */
+  .flotante{position:fixed;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;background:var(--verde);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:50;animation:latido 2.4s infinite}
+  .flotante svg{width:34px;height:34px}
+  @keyframes latido{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 24px rgba(0,0,0,.3)}60%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 8px 24px rgba(0,0,0,.3)}}
+
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;padding:46px 22px 60px;text-align:center}
+    .hero p.bajada{margin-left:auto;margin-right:auto}
+    .precio,.cuenta{justify-content:center}
+    .portada{max-width:300px;order:-1}
+    .cards,.pasos{grid-template-columns:1fr}
+    .pasos{gap:40px}
+    section{padding:60px 0}
+    .btn{width:100%;max-width:420px}
+  }
+</style>
+</head>
+<body>
+
+<div class="promo">🎄 Precio de lanzamiento: <b>$11.900</b> con el cupón <span class="cupon">NAVIDAD</span> hasta el viernes 11/12 a las 23:59</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="etiqueta">Ebook · 33 recetas + 4 bonos</span>
+      <h1>Recetas de Navidad <span>bien argentinas</span></h1>
+      <p class="bajada">Las recetas clásicas de las fiestas en casa, explicadas fácil y paso a paso, para la mesa del 24 y de Año Nuevo.</p>
+
+      <div class="precio">
+        <span class="monto">$11.900</span>
+        <span class="detalle">con el cupón NAVIDAD</span>
+      </div>
+
+      <div class="cuenta" id="cuenta" aria-label="Tiempo que queda de la oferta">
+        <div><b id="cd-d">0</b><span>días</span></div>
+        <div><b id="cd-h">00</b><span>horas</span></div>
+        <div><b id="cd-m">00</b><span>min</span></div>
+        <div><b id="cd-s">00</b><span>seg</span></div>
+      </div>
+
+      <a class="btn btn-oro js-wa" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+        Comprar por WhatsApp
+      </a>
+      <p class="nota-btn">Te abre WhatsApp con el mensaje listo para pedirlo.</p>
+    </div>
+
+    <div class="portada">
+      <img src="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_1ykemg2eyk98gr6b7cz07pt9td/d3fb3c03b21cb577a7717cdf1aa714a3_1796692202185.png" alt="Portada del ebook Recetas de Navidad bien argentinas">
+      <div class="sello"><b>33</b><small>recetas</small></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 class="titulo">Lo que no puede faltar el 24</h2>
+    <p class="sub">Escritas como te las explicaría alguien de tu familia: ingredientes que conseguís en cualquier súper, pasos claros y los trucos para que salgan bien de una.</p>
+    <div class="recetas">
+      <div class="receta"><span class="ico">🥩</span>Vitel toné</div>
+      <div class="receta"><span class="ico">🌀</span>Matambre arrollado</div>
+      <div class="receta"><span class="ico">🍞</span>Pan dulce clásico y de chocolate</div>
+      <div class="receta"><span class="ico">🎂</span>Budín navideño</div>
+      <div class="receta"><span class="ico">🥜</span>Mantecol casero</div>
+      <div class="receta"><span class="ico">🍬</span>Garrapiñada y turrón de maní</div>
+      <div class="receta"><span class="ico">🍰</span>Pionono pintado con glasé real</div>
+      <div class="receta"><span class="ico">🍹</span>Clericó y ananá fizz</div>
+      <div class="receta mas"><span class="ico">🎁</span>Y 22 recetas más + 4 bonos</div>
+    </div>
+  </div>
+</section>
+
+<section class="beneficios">
+  <div class="wrap">
+    <h2 class="titulo">Pensado para que cocines tranqui</h2>
+    <p class="sub">Sin vueltas, sin términos raros y siempre a mano.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">🧉</div>
+        <h3>Lenguaje de acá</h3>
+        <p>Nada de recetas traducidas ni términos raros. Te habla como hablamos nosotros, con medidas y nombres que conocés.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📝</div>
+        <h3>Paso a paso</h3>
+        <p>Cada receta va ordenada: qué comprar, qué preparar antes y qué hacer el mismo día, para que no te agarre el apuro a la noche.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📱</div>
+        <h3>Siempre a mano</h3>
+        <p>Es un PDF: lo tenés en el celu mientras cocinás, lo pasás a la tablet o lo imprimís y lo pegás en la heladera.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-comprar">
+  <div class="wrap">
+    <h2 class="titulo">Cómo lo comprás</h2>
+    <p class="sub">Todo por WhatsApp, directo y sin vueltas.</p>
+    <div class="pasos">
+      <div class="paso">
+        <span class="num">1</span>
+        <h3>Tocás comprar</h3>
+        <p>Se abre WhatsApp con el mensaje ya escrito para pedir el ebook. Solo tenés que enviarlo.</p>
+      </div>
+      <div class="paso">
+        <span class="num">2</span>
+        <h3>Pagás $11.900</h3>
+        <p>Te pasamos los datos para el pago. Precio de lanzamiento con el cupón NAVIDAD, válido hasta el viernes 11/12.</p>
+      </div>
+      <div class="paso">
+        <span class="num">3</span>
+        <h3>Recibís el PDF</h3>
+        <p>Apenas se confirma el pago, te mandamos el ebook para descargarlo y empezar a cocinar.</p>
+      </div>
+    </div>
+    <div class="centro">
+      <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+        Lo quiero · $11.900
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2 class="titulo">Preguntas frecuentes</h2>
+    <p class="sub">Si te queda alguna duda, escribinos por WhatsApp.</p>
+    <div class="faq-lista">
+      <details>
+        <summary>¿Es un libro impreso?</summary>
+        <p>No, es un ebook en PDF. Si querés tenerlo en papel, lo podés imprimir en tu casa o en cualquier librería.</p>
+      </details>
+      <details>
+        <summary>¿Cuándo lo recibo?</summary>
+        <p>Apenas se confirma el pago, te mandamos el PDF para que lo descargues.</p>
+      </details>
+      <details>
+        <summary>¿Necesito saber cocinar?</summary>
+        <p>Para nada. Las recetas están explicadas con lenguaje simple y paso a paso, pensadas para que te salgan aunque sea tu primera Navidad a cargo de la mesa.</p>
+      </details>
+      <details>
+        <summary>¿Cómo pago?</summary>
+        <p>Por WhatsApp te pasamos los datos y coordinamos el pago al toque.</p>
+      </details>
+      <details>
+        <summary>¿Lo puedo abrir en el celular?</summary>
+        <p>Sí. El PDF se abre en cualquier celular, tablet o computadora.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <h2>Este año, la mesa <span>la armás vos</span></h2>
+    <p>Todas las recetas de las fiestas en un solo lugar, listas para el 24 y el 31.</p>
+    <a class="btn btn-oro js-wa" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+      Comprar el ebook · $11.900
+    </a>
+  </div>
+</section>
+
+<footer>
+  Recetas de Navidad bien argentinas · Consultas y compras por <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp +54 9 11 5163-5201</a>
+</footer>
+
+<a class="flotante js-wa" href="#" target="_blank" rel="noopener" aria-label="Comprar por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+  // ====== CONFIGURACIÓN (editá acá) ======
+  var TELEFONO = "5491151635201"; // +54 9 11 5163-5201
+  var MENSAJE  = "¡Hola! 🎄 Quiero comprar el ebook *Recetas de Navidad bien argentinas* a $11.900 con el cupón NAVIDAD. ¿Cómo hago el pago?";
+  var FIN_OFERTA = new Date("2026-12-11T23:59:59-03:00");
+  // =======================================
+
+  var link = "https://wa.me/" + TELEFONO + "?text=" + encodeURIComponent(MENSAJE);
+  document.querySelectorAll(".js-wa").forEach(function(a){ a.href = link; });
+
+  function dos(n){ return n < 10 ? "0" + n : "" + n; }
+  function tick(){
+    var resta = FIN_OFERTA - new Date();
+    var cuenta = document.getElementById("cuenta");
+    if (resta <= 0){ cuenta.style.display = "none"; return; }
+    var s = Math.floor(resta / 1000);
+    document.getElementById("cd-d").textContent = Math.floor(s / 86400);
+    document.getElementById("cd-h").textContent = dos(Math.floor(s % 86400 / 3600));
+    document.getElementById("cd-m").textContent = dos(Math.floor(s % 3600 / 60));
+    document.getElementById("cd-s").textContent = dos(s % 60);
+  }
+  tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
