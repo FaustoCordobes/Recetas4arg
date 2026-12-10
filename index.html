@@ -40,6 +40,19 @@
   .precio{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:24px}
   .precio .monto{font-family:"Yeseva One",serif;font-size:46px;color:var(--dorado)}
   .precio .detalle{font-size:15px;opacity:.9}
+  .precio .antes{font-size:22px;font-weight:700;opacity:.8;text-decoration:line-through;text-decoration-color:var(--dorado);text-decoration-thickness:3px}
+  .promo s{opacity:.75;margin-right:4px}
+
+  /* Bonos */
+  .bonos{background:var(--tinta);color:#fff}
+  .bonos .titulo span{color:var(--dorado)}
+  .bonos .sub{color:#E8D7B8;opacity:1}
+  .bonos-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .bono{background:linear-gradient(160deg,#3A1118 0,#24090E 100%);border:1px solid rgba(242,183,5,.35);border-radius:18px;padding:30px 22px 24px;position:relative}
+  .bono .tag{position:absolute;top:-13px;left:22px;background:var(--dorado);color:var(--tinta);font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+  .bono .ico{font-size:38px;margin-bottom:8px}
+  .bono h3{font-size:23px;color:var(--dorado);margin-bottom:8px}
+  .bono p{font-size:16px;color:#E8D7B8}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:Figtree,sans-serif;font-weight:800;font-size:18px;text-decoration:none;border-radius:999px;padding:17px 30px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:none}
   .btn:hover{transform:translateY(-2px)}
   .btn-oro{background:var(--dorado);color:var(--tinta);box-shadow:0 8px 0 #B38700}
@@ -116,6 +129,7 @@
     .precio,.cuenta{justify-content:center}
     .portada{max-width:300px;order:-1}
     .cards,.pasos{grid-template-columns:1fr}
+    .bonos-grid{grid-template-columns:1fr 1fr;row-gap:30px}
     .pasos{gap:40px}
     section{padding:60px 0}
     .btn{width:100%;max-width:420px}
@@ -124,7 +138,7 @@
 </head>
 <body>
 
-<div class="promo">🎄 Precio de lanzamiento: <b>$11.900</b> con el cupón <span class="cupon">NAVIDAD</span> hasta el viernes 11/12 a las 23:59</div>
+<div class="promo">🎄 Precio de lanzamiento: <s>$15.000</s> <b>$11.900</b> con el cupón <span class="cupon">NAVIDAD</span> hasta el viernes 11/12 a las 23:59</div>
 
 <header class="hero">
   <div class="wrap hero-grid">
@@ -134,6 +148,7 @@
       <p class="bajada">Las recetas clásicas de las fiestas en casa, explicadas fácil y paso a paso, para la mesa del 24 y de Año Nuevo.</p>
 
       <div class="precio">
+        <span class="antes">antes $15.000</span>
         <span class="monto">$11.900</span>
         <span class="detalle">con el cupón NAVIDAD</span>
       </div>
@@ -172,7 +187,40 @@
       <div class="receta"><span class="ico">🍬</span>Garrapiñada y turrón de maní</div>
       <div class="receta"><span class="ico">🍰</span>Pionono pintado con glasé real</div>
       <div class="receta"><span class="ico">🍹</span>Clericó y ananá fizz</div>
-      <div class="receta mas"><span class="ico">🎁</span>Y 22 recetas más + 4 bonos</div>
+      <a class="receta mas" href="#bonos" style="text-decoration:none"><span class="ico">🎁</span>Y 22 recetas más + 4 bonos</a>
+    </div>
+  </div>
+</section>
+
+<section class="bonos" id="bonos">
+  <div class="wrap">
+    <h2 class="titulo">Y además, <span>4 bonos de regalo</span></h2>
+    <p class="sub">Vienen incluidos con el ebook, sin pagar nada extra.</p>
+    <div class="bonos-grid">
+      <div class="bono">
+        <span class="tag">Bono 1</span>
+        <div class="ico">🍽️</div>
+        <h3>Menús armados</h3>
+        <p>Combinaciones listas para la mesa del 24 y del 31, para no pensar qué servir.</p>
+      </div>
+      <div class="bono">
+        <span class="tag">Bono 2</span>
+        <div class="ico">🛒</div>
+        <h3>Lista de compras</h3>
+        <p>Todo lo que tenés que comprar, ordenado para ir al súper una sola vez.</p>
+      </div>
+      <div class="bono">
+        <span class="tag">Bono 3</span>
+        <div class="ico">💰</div>
+        <h3>Recetas para vender en las fiestas</h3>
+        <p>Preparaciones para hacer y vender en diciembre y sumar una plata extra.</p>
+      </div>
+      <div class="bono">
+        <span class="tag">Bono 4</span>
+        <div class="ico">👑</div>
+        <h3>Rosca de Reyes</h3>
+        <p>La receta para cerrar las fiestas el 6 de enero.</p>
+      </div>
     </div>
   </div>
 </section>
